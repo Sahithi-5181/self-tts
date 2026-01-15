@@ -1,0 +1,5 @@
+{
+  "name": "PolyVoice TTS Studio",
+  "description": "A professional-grade multi-lingual Text-to-Speech application featuring high-fidelity voice synthesis for English and Telugu, powered by Gemini 2.5 Flash TTS.",
+  "requestFramePermissions": []
+}
